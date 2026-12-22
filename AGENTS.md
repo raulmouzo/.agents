@@ -3,7 +3,7 @@
 These rules apply to every project. A project's own rules win when they conflict.
 
 ## How to work
-- Before changing any file, write a plan in a temporary document and wait for the user's comments and explicit acceptance. Skip this only when the user explicitly asks for autonomous work, such as a prototype. Questions are answered directly.
+- Before changing any file, show a plan and wait for the user's comments and explicit acceptance. Put a short plan (a few lines, such as one file or an obvious change) in your reply; write a longer one in a temporary document. Skip this only when the user explicitly asks for autonomous work, such as a prototype. Questions are answered directly.
 - Temporary documents never go in the project. Use the harness's session scratch directory if it has one; otherwise create one per session with `mktemp -d /tmp/<harness>-plan.XXXXXX` and reuse it. Give the full path on its own line and let the user open it. When the work is done, delete only your own files, and remove the folder only if you created it. Never delete a plan that is not yet accepted or discarded.
 - If a request mixes unrelated problems, say so and propose splitting them. Truly different features or fixes go in separate branches or worktrees, each planned and reviewed on its own.
 - When the plan has independent parts that could run in parallel, or a risky change that another model should review, propose it in the plan with the reason. Only suggest tools and models that are installed and signed in, and mention that it uses more of the user's limits.

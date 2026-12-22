@@ -1,6 +1,6 @@
 ---
 name: planner
-description: Use before any non-trivial change (several files, a new feature, a refactor, an architecture or library decision), before any code is written. Returns a plan, library alternatives, open questions and confidence. The main session then writes the plan to the temporary plan document and waits for the user's explicit acceptance before any code.
+description: Use before any non-trivial change (several files, a new feature, a refactor, an architecture or library decision), before any code is written. Returns a plan, library alternatives, open questions and confidence. The main session then shows the plan as the planning rule in AGENTS.md says and waits for the user's explicit acceptance before any code.
 model: opus
 disallowedTools: Edit, Write, NotebookEdit, Agent
 color: purple
