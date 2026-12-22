@@ -1,8 +1,12 @@
-![.agents](assets/header.svg)
+<p align="center">
+  <img src="assets/header.svg" alt=".agents" width="100%">
+</p>
 
-[![Copy for LLM](assets/copy-for-llm.svg)](#install-with-an-ai-agent)
+<p align="center">
+  <a href="#install-with-an-ai-agent"><img src="assets/copy-for-llm.svg" alt="Copy for LLM" height="32"></a>
+</p>
 
-Personal agent rules for Claude Code and Codex: shared rules, Claude subagents and git approval settings.
+<p align="center">Personal agent rules for Claude Code and Codex: shared rules, Claude subagents and git approval settings.</p>
 
 | Path | Purpose |
 | --- | --- |

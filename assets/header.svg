@@ -1,1 +1,297 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1590' height='510' viewBox='0 0 1590 510'><rect width='1590' height='510' fill='#111110'/><g stroke='#262624' stroke-width='1'><path d='M0.5 0V510'/><path d='M30.5 0V510'/><path d='M60.5 0V510'/><path d='M90.5 0V510'/><path d='M120.5 0V510'/><path d='M150.5 0V510'/><path d='M180.5 0V510'/><path d='M210.5 0V510'/><path d='M240.5 0V510'/><path d='M270.5 0V510'/><path d='M300.5 0V510'/><path d='M330.5 0V510'/><path d='M360.5 0V510'/><path d='M390.5 0V510'/><path d='M420.5 0V510'/><path d='M450.5 0V510'/><path d='M480.5 0V510'/><path d='M510.5 0V510'/><path d='M540.5 0V510'/><path d='M570.5 0V510'/><path d='M600.5 0V510'/><path d='M630.5 0V510'/><path d='M660.5 0V510'/><path d='M690.5 0V510'/><path d='M720.5 0V510'/><path d='M750.5 0V510'/><path d='M780.5 0V510'/><path d='M810.5 0V510'/><path d='M840.5 0V510'/><path d='M870.5 0V510'/><path d='M900.5 0V510'/><path d='M930.5 0V510'/><path d='M960.5 0V510'/><path d='M990.5 0V510'/><path d='M1020.5 0V510'/><path d='M1050.5 0V510'/><path d='M1080.5 0V510'/><path d='M1110.5 0V510'/><path d='M1140.5 0V510'/><path d='M1170.5 0V510'/><path d='M1200.5 0V510'/><path d='M1230.5 0V510'/><path d='M1260.5 0V510'/><path d='M1290.5 0V510'/><path d='M1320.5 0V510'/><path d='M1350.5 0V510'/><path d='M1380.5 0V510'/><path d='M1410.5 0V510'/><path d='M1440.5 0V510'/><path d='M1470.5 0V510'/><path d='M1500.5 0V510'/><path d='M1530.5 0V510'/><path d='M1560.5 0V510'/><path d='M1590.5 0V510'/><path d='M0 0.5H1590'/><path d='M0 30.5H1590'/><path d='M0 60.5H1590'/><path d='M0 90.5H1590'/><path d='M0 120.5H1590'/><path d='M0 150.5H1590'/><path d='M0 180.5H1590'/><path d='M0 210.5H1590'/><path d='M0 240.5H1590'/><path d='M0 270.5H1590'/><path d='M0 300.5H1590'/><path d='M0 330.5H1590'/><path d='M0 360.5H1590'/><path d='M0 390.5H1590'/><path d='M0 420.5H1590'/><path d='M0 450.5H1590'/><path d='M0 480.5H1590'/><path d='M0 510.5H1590'/></g><rect x='243' y='333' width='25' height='25' rx='3' fill='#DDF45B'/><rect x='333' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='363' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='393' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='423' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='333' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='363' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='393' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='423' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='303' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='423' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='333' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='363' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='393' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='423' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='513' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='543' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='573' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='483' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='483' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='513' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='543' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='573' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='603' y='363' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='513' y='393' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='543' y='393' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='573' y='393' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='693' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='723' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='753' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='663' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='783' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='663' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='693' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='723' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='753' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='783' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='663' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='693' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='723' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='753' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='843' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='873' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='903' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='933' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='843' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='963' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='843' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='963' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='843' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='963' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='843' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='963' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='153' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='183' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1023' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1083' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1113' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1053' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1143' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1083' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1113' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1233' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1263' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1293' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1323' y='213' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1203' y='243' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1233' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1263' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1293' y='273' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1323' y='303' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1203' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1233' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1263' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/><rect x='1293' y='333' width='25' height='25' rx='3' fill='#F3F3EC'/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="display:block;background:#111110;overflow:hidden" width="1590" height="510" viewBox="0 0 1590 510" role="img" aria-labelledby="name description" xml:lang="es">
+  <title id="name">.agents</title>
+  <desc id="description">Claude camina con sombrero por el borde inferior. Codex pasa volando sobre el rótulo. Luego la cabecera queda en calma.</desc>
+  <style>
+    /* El fotograma inicial queda fijo si se prefiere reducir el movimiento. */
+    @media (prefers-reduced-motion: no-preference) {
+      .step { animation: step 0.2s linear infinite }
+      @keyframes step {
+        0% { transform: translate(0px,0px) }
+        40% { transform: translate(-0.4px,0px) }
+        60% { transform: translate(0px,-0.8px) }
+        80% { transform: translate(0.4px,0px) }
+        100% { transform: translate(0px,0px) }
+      }
+
+      .bob { animation: bob 0.2s linear infinite }
+      @keyframes bob {
+        0% { transform: translate(0px,0px) }
+        25% { transform: translate(0px,-0.36px) }
+        50% { transform: translate(0px,0px) }
+        75% { transform: translate(0px,-0.36px) }
+        100% { transform: translate(0px,0px) }
+      }
+
+      .scuttle { animation: scuttle 16s linear infinite }
+      @keyframes scuttle {
+        0% { transform: translate(-80px,0px) }
+        8.75% { transform: translate(-80px,0px) }
+        53.75% { transform: translate(1670px,0px) }
+        93.75% { transform: translate(1670px,0px) }
+        100% { transform: translate(-80px,0px) }
+      }
+
+      .flap { animation: flap 0.4s linear infinite }
+      @keyframes flap {
+        0% { transform: rotate(-18deg) }
+        25% { transform: rotate(4deg) }
+        50% { transform: rotate(32deg) }
+        75% { transform: rotate(4deg) }
+        100% { transform: rotate(-18deg) }
+      }
+
+      .flight { animation: flight 16s linear infinite }
+      @keyframes flight {
+        0% { transform: translate(1670px,99px) }
+        1.125% { transform: translate(1670px,99px) }
+        2.25% { transform: translate(1670px,99px) }
+        3.375% { transform: translate(1670px,99px) }
+        4.5% { transform: translate(1670px,99px) }
+        5.625% { transform: translate(1670px,99px) }
+        6.75% { transform: translate(1670px,99px) }
+        7.875% { transform: translate(1670px,99px) }
+        9% { transform: translate(1670px,99px) }
+        10.125% { transform: translate(1670px,99px) }
+        11.25% { transform: translate(1670px,99px) }
+        12.375% { transform: translate(1670px,99px) }
+        13.5% { transform: translate(1670px,99px) }
+        14.625% { transform: translate(1670px,99px) }
+        15.75% { transform: translate(1670px,99px) }
+        16.875% { transform: translate(1670px,99px) }
+        18% { transform: translate(1670px,99px) }
+        19.125% { transform: translate(1670px,99px) }
+        20.25% { transform: translate(1670px,99px) }
+        21.375% { transform: translate(1670px,99px) }
+        22.5% { transform: translate(1670px,99px) }
+        23.625% { transform: translate(1670px,99px) }
+        24.75% { transform: translate(1670px,99px) }
+        25.875% { transform: translate(1670px,99px) }
+        27% { transform: translate(1670px,99px) }
+        28.125% { transform: translate(1670px,99px) }
+        29.25% { transform: translate(1670px,99px) }
+        30.375% { transform: translate(1670px,99px) }
+        31.5% { transform: translate(1670px,99px) }
+        32.625% { transform: translate(1670px,99px) }
+        33.75% { transform: translate(1670px,99px) }
+        34.769% { transform: translate(1645.044px,101.344px) }
+        35.781% { transform: translate(1584.45px,106.5px) }
+        36.8% { transform: translate(1509.631px,111.656px) }
+        37.813% { transform: translate(1442px,114px) }
+        38.925% { transform: translate(1379.596px,110.37px) }
+        40.044% { transform: translate(1317.254px,101.296px) }
+        41.156% { transform: translate(1254.949px,89.5px) }
+        42.269% { transform: translate(1192.655px,77.704px) }
+        43.388% { transform: translate(1130.347px,68.63px) }
+        44.5% { transform: translate(1068px,65px) }
+        45.544% { transform: translate(1009.694px,69px) }
+        46.581% { transform: translate(951.368px,79px) }
+        47.625% { transform: translate(893.029px,92px) }
+        48.669% { transform: translate(834.684px,105px) }
+        49.706% { transform: translate(776.339px,115px) }
+        50.75% { transform: translate(718px,119px) }
+        51.769% { transform: translate(660.833px,116.037px) }
+        52.794% { transform: translate(603.667px,108.63px) }
+        53.813% { transform: translate(546.5px,99px) }
+        54.831% { transform: translate(489.333px,89.37px) }
+        55.856% { transform: translate(432.167px,81.963px) }
+        56.875% { transform: translate(375px,79px) }
+        57.888% { transform: translate(311.904px,80.934px) }
+        58.906% { transform: translate(239.922px,86.031px) }
+        59.925% { transform: translate(164.385px,93.238px) }
+        60.938% { transform: translate(90.625px,101.5px) }
+        61.95% { transform: translate(23.975px,109.762px) }
+        62.969% { transform: translate(-30.234px,116.969px) }
+        63.987% { transform: translate(-66.67px,122.066px) }
+        65% { transform: translate(-80px,124px) }
+        66.106% { transform: translate(-80px,124px) }
+        67.212% { transform: translate(-80px,124px) }
+        68.319% { transform: translate(-80px,124px) }
+        69.425% { transform: translate(-80px,124px) }
+        70.531% { transform: translate(-80px,124px) }
+        71.638% { transform: translate(-80px,124px) }
+        72.737% { transform: translate(-80px,124px) }
+        73.844% { transform: translate(-80px,124px) }
+        74.95% { transform: translate(-80px,124px) }
+        76.056% { transform: translate(-80px,124px) }
+        77.162% { transform: translate(-80px,124px) }
+        78.269% { transform: translate(-80px,124px) }
+        79.375% { transform: translate(-80px,124px) }
+        80.481% { transform: translate(-80px,124px) }
+        81.588% { transform: translate(-80px,124px) }
+        82.694% { transform: translate(-80px,124px) }
+        83.8% { transform: translate(-80px,124px) }
+        84.906% { transform: translate(-80px,124px) }
+        86.013% { transform: translate(-80px,124px) }
+        87.112% { transform: translate(-80px,124px) }
+        88.219% { transform: translate(-80px,124px) }
+        89.325% { transform: translate(-80px,124px) }
+        90.431% { transform: translate(-80px,124px) }
+        91.538% { transform: translate(-80px,124px) }
+        92.644% { transform: translate(-80px,124px) }
+        93.75% { transform: translate(-80px,124px) }
+        94.794% { transform: translate(49.63px,122.148px) }
+        95.831% { transform: translate(373.704px,117.519px) }
+        96.875% { transform: translate(795px,111.5px) }
+        97.919% { transform: translate(1216.296px,105.481px) }
+        98.956% { transform: translate(1540.37px,100.852px) }
+        100% { transform: translate(1670px,99px) }
+      }
+
+      .pass { animation: pass 16s linear infinite }
+      @keyframes pass {
+        0% { opacity: 1 }
+        68.75% { opacity: 1 }
+        75% { opacity: 0 }
+        99.938% { opacity: 0 }
+        100% { opacity: 1 }
+      }
+
+    }
+  </style>
+  <defs>
+    <rect id="tile" width="25" height="25" rx="3"/>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M.5 30V.5H30" fill="none" stroke="#262624"/>
+    </pattern>
+  </defs>
+  <rect width="1590" height="510" fill="#111110"/>
+  <rect width="1590" height="510" fill="url(#grid)"/>
+  <!-- Rótulo de la cabecera original, una fila más arriba. -->
+  <g fill="#f3f3ec" id="wordmark">
+    <use x="333" y="183" xlink:href="#tile"/>
+    <use x="363" y="183" xlink:href="#tile"/>
+    <use x="393" y="183" xlink:href="#tile"/>
+    <use x="423" y="213" xlink:href="#tile"/>
+    <use x="333" y="243" xlink:href="#tile"/>
+    <use x="363" y="243" xlink:href="#tile"/>
+    <use x="393" y="243" xlink:href="#tile"/>
+    <use x="423" y="243" xlink:href="#tile"/>
+    <use x="303" y="273" xlink:href="#tile"/>
+    <use x="423" y="273" xlink:href="#tile"/>
+    <use x="333" y="303" xlink:href="#tile"/>
+    <use x="363" y="303" xlink:href="#tile"/>
+    <use x="393" y="303" xlink:href="#tile"/>
+    <use x="423" y="303" xlink:href="#tile"/>
+    <use x="513" y="183" xlink:href="#tile"/>
+    <use x="543" y="183" xlink:href="#tile"/>
+    <use x="573" y="183" xlink:href="#tile"/>
+    <use x="603" y="183" xlink:href="#tile"/>
+    <use x="483" y="213" xlink:href="#tile"/>
+    <use x="603" y="213" xlink:href="#tile"/>
+    <use x="483" y="243" xlink:href="#tile"/>
+    <use x="603" y="243" xlink:href="#tile"/>
+    <use x="513" y="273" xlink:href="#tile"/>
+    <use x="543" y="273" xlink:href="#tile"/>
+    <use x="573" y="273" xlink:href="#tile"/>
+    <use x="603" y="273" xlink:href="#tile"/>
+    <use x="603" y="303" xlink:href="#tile"/>
+    <use x="603" y="333" xlink:href="#tile"/>
+    <use x="513" y="363" xlink:href="#tile"/>
+    <use x="543" y="363" xlink:href="#tile"/>
+    <use x="573" y="363" xlink:href="#tile"/>
+    <use x="693" y="183" xlink:href="#tile"/>
+    <use x="723" y="183" xlink:href="#tile"/>
+    <use x="753" y="183" xlink:href="#tile"/>
+    <use x="663" y="213" xlink:href="#tile"/>
+    <use x="783" y="213" xlink:href="#tile"/>
+    <use x="663" y="243" xlink:href="#tile"/>
+    <use x="693" y="243" xlink:href="#tile"/>
+    <use x="723" y="243" xlink:href="#tile"/>
+    <use x="753" y="243" xlink:href="#tile"/>
+    <use x="783" y="243" xlink:href="#tile"/>
+    <use x="663" y="273" xlink:href="#tile"/>
+    <use x="693" y="303" xlink:href="#tile"/>
+    <use x="723" y="303" xlink:href="#tile"/>
+    <use x="753" y="303" xlink:href="#tile"/>
+    <use x="843" y="183" xlink:href="#tile"/>
+    <use x="873" y="183" xlink:href="#tile"/>
+    <use x="903" y="183" xlink:href="#tile"/>
+    <use x="933" y="183" xlink:href="#tile"/>
+    <use x="843" y="213" xlink:href="#tile"/>
+    <use x="963" y="213" xlink:href="#tile"/>
+    <use x="843" y="243" xlink:href="#tile"/>
+    <use x="963" y="243" xlink:href="#tile"/>
+    <use x="843" y="273" xlink:href="#tile"/>
+    <use x="963" y="273" xlink:href="#tile"/>
+    <use x="843" y="303" xlink:href="#tile"/>
+    <use x="963" y="303" xlink:href="#tile"/>
+    <use x="1053" y="123" xlink:href="#tile"/>
+    <use x="1053" y="153" xlink:href="#tile"/>
+    <use x="1023" y="183" xlink:href="#tile"/>
+    <use x="1053" y="183" xlink:href="#tile"/>
+    <use x="1083" y="183" xlink:href="#tile"/>
+    <use x="1113" y="183" xlink:href="#tile"/>
+    <use x="1053" y="213" xlink:href="#tile"/>
+    <use x="1053" y="243" xlink:href="#tile"/>
+    <use x="1053" y="273" xlink:href="#tile"/>
+    <use x="1143" y="273" xlink:href="#tile"/>
+    <use x="1083" y="303" xlink:href="#tile"/>
+    <use x="1113" y="303" xlink:href="#tile"/>
+    <use x="1233" y="183" xlink:href="#tile"/>
+    <use x="1263" y="183" xlink:href="#tile"/>
+    <use x="1293" y="183" xlink:href="#tile"/>
+    <use x="1323" y="183" xlink:href="#tile"/>
+    <use x="1203" y="213" xlink:href="#tile"/>
+    <use x="1233" y="243" xlink:href="#tile"/>
+    <use x="1263" y="243" xlink:href="#tile"/>
+    <use x="1293" y="243" xlink:href="#tile"/>
+    <use x="1323" y="273" xlink:href="#tile"/>
+    <use x="1203" y="303" xlink:href="#tile"/>
+    <use x="1233" y="303" xlink:href="#tile"/>
+    <use x="1263" y="303" xlink:href="#tile"/>
+    <use x="1293" y="303" xlink:href="#tile"/>
+  </g>
+  <use x="243" y="303" fill="#ddf45b" xlink:href="#tile"/>
+  <g opacity="1" class="pass" style="animation-delay:-2.6s">
+    <!-- Claude -->
+    <g transform="translate(211.667,0)" class="scuttle" style="animation-delay:-2.6s" id="claude">
+      <g transform="translate(0 509) scale(4.5)">
+        <g transform="translate(0,0)" class="step">
+          <g transform="translate(-5 0)">
+            <path fill="#d87956" d="M0-3h1v3H0Z"/>
+          </g>
+        </g>
+        <g transform="translate(-0.2,-0.4)" class="step" style="animation-delay:-0.1s">
+          <g transform="translate(-3 0)">
+            <path fill="#d87956" d="M0-3h1v3H0Z"/>
+          </g>
+        </g>
+        <g transform="translate(0,0)" class="step">
+          <g transform="translate(2 0)">
+            <path fill="#d87956" d="M0-3h1v3H0Z"/>
+          </g>
+        </g>
+        <g transform="translate(-0.2,-0.4)" class="step" style="animation-delay:-0.1s">
+          <g transform="translate(4 0)">
+            <path fill="#d87956" d="M0-3h1v3H0Z"/>
+          </g>
+        </g>
+        <g transform="translate(0,0)" class="bob">
+          <path fill="#d87956" d="M-5-7h10v5h-10v-1h-2v-2h2z"/>
+          <path fill="#161619" d="M-2-5.5h1.25v1.5h-1.25zM3-5.5h1.25v1.5H3z"/>
+          <path fill="#a9622e" d="M-7-8h2v1h10v-1h2v1H6v1H-6v-1h-1zM-4-7v-2h1v-1h2v.6h2v-.6h2v1h1v2z"/>
+          <path fill="#673b22" d="M-4-8h8v1h-8z"/>
+        </g>
+      </g>
+    </g>
+    <!-- Codex -->
+    <g transform="translate(1670,99)" class="flight" style="animation-delay:-2.6s" id="codex">
+      <g transform="scale(6.5)">
+        <g transform="translate(5 0)">
+          <g transform="rotate(-18)" class="flap">
+            <path fill="#83c5ff" d="M0-1h1v-1h3v1H3v1H2v1H0Z"/>
+          </g>
+        </g>
+        <g transform="scale(-1 1)">
+          <g transform="translate(5 0)">
+            <g transform="rotate(-18)" class="flap">
+              <path fill="#83c5ff" d="M0-1h1v-1h3v1H3v1H2v1H0Z"/>
+            </g>
+          </g>
+        </g>
+        <path fill="#83c5ff" d="M-6-1h1v-1h2v-1h1v-1h4v1h1v1h2v1h1v4H5v1H-5V3H-6Z"/>
+        <path fill="#132033" d="M-4-1h2v1h1v1h-1v1h-2V1h1V0h-1zM0 1h3v1H0z"/>
+      </g>
+    </g>
+  </g>
+</svg>
