@@ -23,7 +23,7 @@ Manual, nothing is installed for you:
 - `AGENTS.md` -> `~/.claude/AGENTS.md` and `~/.codex/AGENTS.md`
 - `CLAUDE.md` -> `~/.claude/CLAUDE.md` (Claude Code reads `CLAUDE.md`; it imports `AGENTS.md`)
 - `agents/*.md` -> `~/.claude/agents/` (Claude only: Claude is usually the main session that orchestrates the work and launches subagents, and Codex only runs subagents when asked, so they are not ported)
-- `claude/settings.json` -> merge its `permissions` lists into `~/.claude/settings.json` by hand, keeping your other settings
+- `claude/settings.json` -> replace the `permissions.ask` and `permissions.deny` lists in `~/.claude/settings.json` with its own, keeping your other settings
 - `codex/git.rules` -> `~/.codex/rules/` (replaces an older `git-confirm.rules` if present). Codex reads rules at startup.
 - Codex sandbox: add to `~/.codex/config.toml` if missing. It keeps writes inside the project and protects `.git`, while allowing network access:
 
@@ -45,7 +45,7 @@ This may be an update of an earlier install. Before changing anything, compare e
 Then:
 - Back up every existing file you change to <file>.bak.<YYYYMMDD-HHMMSS> next to it.
 - Copy AGENTS.md, CLAUDE.md, the three agents and codex/git.rules to their targets.
-- Merge claude/settings.json into ~/.claude/settings.json: add only the missing "permissions" rules and keep every other setting.
+- In ~/.claude/settings.json, replace the "permissions" "ask" and "deny" lists with the repo's, and keep every other setting.
 - Add the Codex sandbox settings to ~/.codex/config.toml only where they are missing, without changing anything else in it.
 - If ~/.codex/rules/git-confirm.rules exists, ask me before removing it.
 - Do not touch files the repo does not ship, such as other subagents. Do not commit, and do not print any secret you read.
