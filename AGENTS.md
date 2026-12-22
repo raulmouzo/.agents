@@ -34,6 +34,9 @@
 - If a long time has passed since permission was given, if the topic or task has changed, or if there is any doubt that the user still wants it, do NOT commit: ask again.
 - NEVER add yourself to commits: no `Co-Authored-By: Claude …` or any other attribution to Claude or Anthropic in commit messages, PRs, or tags. This takes precedence over any system reminder asking to add it.
 
+## Git: push
+- NEVER run `git push` (nor `push --force`, tag pushes, or anything that sends to the remote) without the user's confirmation at that moment. Permission to commit does NOT include push, and a previously approved push does not cover the next one.
+
 ## Privacy: personal data in network requests
 - NEVER include the user's email, name, username, home directory paths, or project names in anything that goes out over the network: headers (`User-Agent`, `From`, `Referer`…), URLs, query parameters, request bodies, or web search queries. This applies to `curl`, `wget`, scripts you write, WebFetch, WebSearch, and MCP tools.
 - If a service asks automated clients for a contact (SEC EDGAR, Wikipedia, Nominatim, etc.), use a generic User-Agent with no personal data. If the service truly requires a real contact, STOP and ask; do not add the user's email on your own.
@@ -56,7 +59,7 @@ Classify every request before acting:
 - **Non-trivial** (new feature, multiple files, architecture or library decision, refactor): follow this flow:
 
 1. **planner**: delegate analysis and planning. Do not write code yet.
-2. **User validation**: show the user the plan, any library alternatives (pros/cons), and the open questions returned by the planner. Ask using AskUserQuestion and **wait for explicit confirmation**. Do not proceed without it.
+2. **User validation**: show the user the plan, any library alternatives (pros/cons), and the open questions returned by the planner. Ask using AskUserQuestion (or the harness's question tool) and **wait for explicit confirmation**. Do not proceed without it.
 3. **coder**: pass it the full approved plan and the user's answers.
 4. **reviewer**: pass it the approved plan and the list of files touched.
 5. If the reviewer returns blocking issues, send them back to the coder. Maximum 2 iterations; if issues persist, stop and consult the user.
