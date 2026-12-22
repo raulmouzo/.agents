@@ -1,5 +1,7 @@
 ![.agents](assets/header.svg)
 
+[![Copy for LLM](assets/copy-for-llm.svg)](#install-with-an-ai-agent)
+
 Personal agent rules for Claude Code and Codex: shared rules, Claude subagents and git approval settings.
 
 | Path | Purpose |
