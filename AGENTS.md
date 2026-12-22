@@ -42,3 +42,10 @@ These rules apply to every project. A project's own rules win when they conflict
 - If you see a secret, do not repeat it.
 - Before proposing a commit, review the diff for secrets, `.env` files, local harness settings and keys. Never use `git add -A` or `git add .` without checking what would be added.
 - If you find an exposed secret, warn the user that it must be rotated. Do not rewrite history on your own.
+
+## Orca
+When the `ORCA_WORKSPACE_ID` environment variable is set, you run inside Orca:
+- Use the `orca-cli` skill to open files, browse, take screenshots and manage terminals, and the `orchestration` skill for other agents. Do not use other browsers, browser extensions or the system's default apps.
+- Open project files with `orca file open`. For temporary documents outside the project, give the path and let the user open it.
+- When a worker reports with `worker_done`, read its report and release it right away with `orca orchestration worker-release --dispatch <id>`. Do not start workers with `--keep-open` unless the user will keep using them.
+- When you finish, close the browser tabs and terminals you opened, once they are idle.
