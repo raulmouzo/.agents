@@ -13,6 +13,3 @@
 
 # Backups
 *.bak
-
-# Timestamped backups made by install.sh
-*.bak.*

@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git -C * commit *)",
+      "Bash(git push *)",
+      "Bash(git -C * push *)",
+      "Bash(git rebase *)",
+      "Bash(git clean *)",
+      "Bash(git filter-branch *)",
+      "Bash(git filter-repo *)",
+      "Bash(git reset --hard *)",
+      "Bash(git stash drop *)",
+      "Bash(git stash clear *)",
+      "Bash(git checkout -f *)",
+      "Bash(git switch -f *)",
+      "Bash(git * --force *)",
+      "Bash(git branch -D *)",
+      "Bash(git branch -d *)",
+      "Bash(git branch -f *)",
+      "Bash(git tag -d *)",
+      "Bash(git tag -f *)",
+      "Bash(gh pr create *)",
+      "Bash(gh pr merge *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(!.env.example)",
+      "Read(**/context.xml)",
+      "Read(**/server.xml)",
+      "Read(**/persistence.xml)"
+    ]
+  }
+}

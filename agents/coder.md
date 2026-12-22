@@ -1,6 +1,6 @@
 ---
 name: coder
-description: Implements a plan that has already been approved by the user. Only use with an explicit approved plan.
+description: Use only after the user has accepted the plan. Pass it the full accepted plan and the user's answers.
 model: sonnet
 disallowedTools: Agent
 color: blue

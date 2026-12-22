@@ -1,0 +1,7 @@
+# Ask before git operations that publish, rewrite history or lose work.
+prefix_rule(pattern=["git", ["commit", "push", "rebase", "clean", "filter-branch", "filter-repo"]], decision="prompt", justification="Needs the user's confirmation")
+prefix_rule(pattern=["git", "reset", "--hard"], decision="prompt", justification="Discards work")
+prefix_rule(pattern=["git", "stash", ["drop", "clear"]], decision="prompt", justification="Discards stashed work")
+prefix_rule(pattern=["git", ["checkout", "switch"], ["-f", "--force"]], decision="prompt", justification="Forced: may discard work")
+prefix_rule(pattern=["git", ["branch", "tag"], ["-D", "-d", "-f", "--force"]], decision="prompt", justification="Deletes or moves a ref")
+prefix_rule(pattern=["gh", "pr", ["create", "merge"]], decision="prompt", justification="Needs the user's confirmation")

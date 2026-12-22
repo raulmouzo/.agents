@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Reviews implemented code against the approved plan and AGENTS.md (or CLAUDE.md as fallback). Use proactively after every coder implementation.
+description: Use after every coder run, passing the accepted plan and the files touched. If it returns blocking issues, send them back to the coder, at most 2 rounds, then stop and ask the user.
 model: opus
 disallowedTools: Edit, Write, NotebookEdit, Agent
 color: red

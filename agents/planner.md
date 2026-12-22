@@ -1,6 +1,6 @@
 ---
 name: planner
-description: Analyzes and plans non-trivial tasks (features, multi-file changes, architecture or library decisions) before any code is written. Use proactively for any non-trivial task.
+description: Use before any non-trivial change (several files, a new feature, a refactor, an architecture or library decision), before any code is written. Returns a plan, library alternatives, open questions and confidence. The main session then writes the plan to the temporary plan document and waits for the user's explicit acceptance before any code.
 model: opus
 disallowedTools: Edit, Write, NotebookEdit, Agent
 color: purple
