@@ -1,4 +1,4 @@
-# .agents
+![.agents](assets/header.svg)
 
 Personal agent rules for Claude Code and Codex: shared rules, Claude subagents and git approval settings.
 
