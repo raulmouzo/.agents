@@ -38,17 +38,17 @@ Manual, nothing is installed for you:
 ### Install with an AI agent
 
 ```text
-Install the agent rules from this repo into my user configuration, following "Install" in README.md. Only install for the tools I have: ~/.claude for Claude Code, ~/.codex for Codex.
+Install or update the agent rules from https://github.com/raulmouzo/.agents in my user configuration, following "Install" in its README.md. Do not clone the repo: read each file from https://raw.githubusercontent.com/raulmouzo/.agents/main/<path>. The files are AGENTS.md, CLAUDE.md, agents/planner.md, agents/coder.md, agents/reviewer.md, claude/settings.json and codex/git.rules. Only install for the tools I have: ~/.claude for Claude Code, ~/.codex for Codex.
 
-Before changing anything, show me the plan: every target file, whether it exists, and the diff against what you would write. Wait for my approval.
+This may be an update of an earlier install. Before changing anything, compare every target with the repo and show me the plan: each target file, whether it exists, and the diff against what you would write. Leave out files that already match. Wait for my approval.
 
 Then:
 - Back up every existing file you change to <file>.bak.<YYYYMMDD-HHMMSS> next to it.
-- Copy AGENTS.md, CLAUDE.md, agents/*.md and codex/git.rules to their targets.
+- Copy AGENTS.md, CLAUDE.md, the three agents and codex/git.rules to their targets.
 - Merge claude/settings.json into ~/.claude/settings.json: add only the missing "permissions" rules and keep every other setting.
 - Add the Codex sandbox settings to ~/.codex/config.toml only where they are missing, without changing anything else in it.
 - If ~/.codex/rules/git-confirm.rules exists, ask me before removing it.
-- Do not touch anything else, do not commit, and do not print any secret you read.
+- Do not touch files the repo does not ship, such as other subagents. Do not commit, and do not print any secret you read.
 
 Finish by listing what changed, and verify the Codex rules with:
 codex execpolicy check --rules ~/.codex/rules/git.rules -- git commit -m test
